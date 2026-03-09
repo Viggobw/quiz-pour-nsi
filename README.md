@@ -1,5 +1,3 @@
-# quiz-pour-nsi
-projet de nsi
 <!DOCTYPE html>
 <html lang="fr">
 <head>
